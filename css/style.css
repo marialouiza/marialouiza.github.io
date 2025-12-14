@@ -1,0 +1,17 @@
+.small-image{
+	width: 50%;
+}
+h1 {
+	color: darkblue;
+	text-align: center;
+}
+h3{
+	color:darkcyan;
+}
+
+body{
+	background-color:lightcyan;
+}
+.row{
+	padding:1em;
+}
